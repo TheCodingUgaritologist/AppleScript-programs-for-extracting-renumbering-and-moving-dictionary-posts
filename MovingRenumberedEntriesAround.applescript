@@ -1,4 +1,4 @@
-- Detta script förutsätter att vi har dels den extraherade, numrerade listan och dels motivdokumentet med dollarnummer insatta; början av programmet är identiskt med dollarnummerskriptet på många sätt, vilket är helt medvetet – det handlar om att åter bygga upp listan på strukter som beskriver numren och titlarna. Men sedan händer det annat :-)
+-- Detta script förutsätter att vi har dels den extraherade, numrerade listan och dels motivdokumentet med dollarnummer insatta; början av programmet är identiskt med dollarnummerskriptet på många sätt, vilket är helt medvetet – det handlar om att åter bygga upp listan på strukter som beskriver numren och titlarna. Men sedan händer det annat :-)
 
 set TheRenumbersText to ""
 set TheListOfRenumbers to {}
