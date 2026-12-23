@@ -10,3 +10,4 @@ Will upload a number of them, piece by piece. They are:
 
 
 All this is actually very much applied programming; I had been putting off these tasks for the book for months and months, until I realized I can make a programming exercise out of the boring stuff :-) . And it works!
+Again: handwritten code; AI consulted for some debug help and a few syntax suggestions (no more than looking it up in a book or on StackOverflow). 
